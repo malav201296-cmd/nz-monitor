@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "name": "Apple iPhone 18 Pro 512GB 5G - Burgundy (Brand New)",
+    "url": "https://www.techcrazy.co.nz/products/apple-iphone-18-pro-512gb-5g-burgundy-brand-new",
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPhone-18-Pro-512GB-5G---Burgundy-MP02000.jpg?v=1793004359",
+    "site": "TechCrazy",
+    "old_price": 2950.0,
+    "new_price": 2749.0,
+    "saving": 201.0,
+    "saving_pct": 6.8,
+    "date_first_seen": "2026-10-26T11:55:36Z",
+    "detected_at": "2026-11-29T04:44:54Z"
+  }
+]
