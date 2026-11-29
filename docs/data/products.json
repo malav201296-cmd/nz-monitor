@@ -45736,7 +45736,7 @@
     "date_first_seen": "2026-06-06T05:35:30Z"
   },
   "https://www.techcrazy.co.nz/products/zeroflex-tko-12-12-1000-rms-subwoofer": {
-    "name": "Zeroflex TKO-12- 12\" 1000 RMS Subwoofer",
+    "name": "Zeroflex TKO-12- 12-inch 1000 RMS Subwoofer - Black (Brand New)",
     "url": "https://www.techcrazy.co.nz/products/zeroflex-tko-12-12-1000-rms-subwoofer",
     "price": 315.0,
     "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/products/CA00578.jpg?v=1778540181",
@@ -64814,5 +64814,13 @@
     "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Hoco-Kids-Quartz-Watch-Built-In-Tracker-For-Apple-Devices-_E112_-WE00297.jpg?v=1795928041",
     "site": "TechCrazy",
     "date_first_seen": "2026-11-29T14:47:19Z"
+  },
+  "https://www.techcrazy.co.nz/products/apple-ipad-pro-2nd-gen-12-9-inch-512gb-wifi-cellular-space-gray-very-good-refurbished": {
+    "name": "Apple iPad Pro 2nd Gen 12.9-inch 512GB Wifi + Cellular - Space Gray (Very Good-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-ipad-pro-2nd-gen-12-9-inch-512gb-wifi-cellular-space-gray-very-good-refurbished",
+    "price": 449.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPad-Pro-2nd-Gen-CT03384-0_9d86cbee-6563-464d-af4a-b830a521cd75.jpg?v=1795968767",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-11-29T23:32:05Z"
   }
 }
