@@ -2434,7 +2434,7 @@
   "https://hotspotelectronics.co.nz/products/screen-repair": {
     "name": "Repair",
     "url": "https://hotspotelectronics.co.nz/products/screen-repair",
-    "price": 235.0,
+    "price": 130.0,
     "image": "",
     "site": "Hotspot Electronics",
     "date_first_seen": "2026-06-06T05:24:57Z"
@@ -4994,7 +4994,7 @@
   "https://www.techcrazy.co.nz/products/apple-iphone-14-pro-128gb-5g-deep-purple-acceptable-refurbished": {
     "name": "Apple iPhone 14 Pro 128GB 5G - Deep Purple (Acceptable-Refurbished)",
     "url": "https://www.techcrazy.co.nz/products/apple-iphone-14-pro-128gb-5g-deep-purple-acceptable-refurbished",
-    "price": 865.0,
+    "price": 799.0,
     "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/AppleiPhone14Pro128GB5G-DeepPurpleMP02268.png?v=1778216255",
     "site": "TechCrazy",
     "date_first_seen": "2026-06-06T05:24:57Z"
@@ -56522,7 +56522,7 @@
   "https://www.techcrazy.co.nz/products/apple-iphone-17-pro-max-256gb-5g-battery-100-silver-very-good-refurbished": {
     "name": "Apple iPhone 17 Pro Max 256GB 5G Battery 100% - Silver (Very Good-Refurbished)",
     "url": "https://www.techcrazy.co.nz/products/apple-iphone-17-pro-max-256gb-5g-battery-100-silver-very-good-refurbished",
-    "price": 1999.0,
+    "price": 1899.0,
     "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPhone-17-Pro-Max-256GB-MP01028.jpg?v=1786902444",
     "site": "TechCrazy",
     "date_first_seen": "2026-08-16T18:15:42Z"
@@ -65262,5 +65262,13 @@
     "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/452991-Product-0-I-638917033537876222.webp?v=1757307914",
     "site": "Hotspot Electronics",
     "date_first_seen": "2026-12-05T05:21:47Z"
+  },
+  "https://hotspotelectronics.co.nz/products/macbook-air-13-inch-m1-chip-with-256gb-8gb-ram-grey-excellent": {
+    "name": "MacBook Air 13-inch M1 Chip with 256GB 8GB RAM Grey Excellent",
+    "url": "https://hotspotelectronics.co.nz/products/macbook-air-13-inch-m1-chip-with-256gb-8gb-ram-grey-excellent",
+    "price": 899.99,
+    "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/refurb-mbp13-space-m1-2020_GEO_NZ-600x600.jpg?v=1796597594",
+    "site": "Hotspot Electronics",
+    "date_first_seen": "2026-12-06T23:45:44Z"
   }
 }
