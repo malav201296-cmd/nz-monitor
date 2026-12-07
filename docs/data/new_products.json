@@ -1,10 +1,26 @@
 [
   {
-    "name": "MacBook Air 13-inch M1 Chip with 256GB 8GB RAM Grey Excellent",
-    "url": "https://hotspotelectronics.co.nz/products/macbook-air-13-inch-m1-chip-with-256gb-8gb-ram-grey-excellent",
-    "price": 899.99,
-    "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/refurb-mbp13-space-m1-2020_GEO_NZ-600x600.jpg?v=1796597594",
+    "name": "AceFast Ultra-Thin 30W Series Type-C To Lightning Cable - White",
+    "url": "https://hotspotelectronics.co.nz/products/acefast-ultra-thin-30w-series-type-c-to-lightning-cable-white",
+    "price": 24.99,
+    "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/Screenshot_2026-09-30_175655.png?v=1790744272",
     "site": "Hotspot Electronics",
-    "date_first_seen": "2026-12-06T23:45:44Z"
+    "date_first_seen": "2026-12-07T05:22:07Z"
+  },
+  {
+    "name": "Hoco Premium Ai Smart Glasses, 8MP HD Camera (DI117) - Black (Brand New) + Rugged Smart Watch Y45 (Bundle)",
+    "url": "https://www.techcrazy.co.nz/products/hoco-premium-ai-smart-glasses-8mp-hd-camera-di117-black-brand-new-rugged-smart-watch-y45-bundle",
+    "price": 149.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Hoco-Premium-Ai-Smart-Glasses-8MP-HD-Camera-_DI117_-BDL00170.jpg?v=1796611440",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-07T05:22:07Z"
+  },
+  {
+    "name": "Payment",
+    "url": "https://www.techcrazy.co.nz/products/payment",
+    "price": 480.0,
+    "image": "",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-07T05:22:07Z"
   }
 ]
