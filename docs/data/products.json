@@ -45754,7 +45754,7 @@
   "https://www.techcrazy.co.nz/products/zeroflex-tko-10-10-1000rms-subwoofer": {
     "name": "Zeroflex TKO-10 - 10\" 1000 RMS Subwoofer",
     "url": "https://www.techcrazy.co.nz/products/zeroflex-tko-10-10-1000rms-subwoofer",
-    "price": 299.0,
+    "price": 227.0,
     "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/products/CA00640.jpg?v=1778540242",
     "site": "TechCrazy",
     "date_first_seen": "2026-06-06T05:35:30Z"
@@ -64530,7 +64530,7 @@
   "https://www.techcrazy.co.nz/products/apple-macbook-pro-2023-14-inch-m3-pro-18gb-512gb-space-grey-very-good-refurbished": {
     "name": "Apple Macbook Pro (2023) 14-inch M3 Pro 18GB 512GB - Space Grey (Very Good-Refurbished)",
     "url": "https://www.techcrazy.co.nz/products/apple-macbook-pro-2023-14-inch-m3-pro-18gb-512gb-space-grey-very-good-refurbished",
-    "price": 2999.0,
+    "price": 2499.0,
     "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-Macbook-Pro-_2023_-14-inch-M3-CT08687_a8e1c194-aeae-409e-8a69-d6c3c76ab48e.jpg?v=1795585486",
     "site": "TechCrazy",
     "date_first_seen": "2026-11-25T16:31:15Z"
@@ -65534,5 +65534,85 @@
     "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Case-Artistry-Mag-Armor-Tactical-Case-for-iPhone-16e---17e---Black-MBA02892.jpg?v=1796693822",
     "site": "TechCrazy",
     "date_first_seen": "2026-12-08T05:57:16Z"
+  },
+  "https://www.techcrazy.co.nz/products/apple-iphone-15-pro-max-256gb-5g-black-titanium-good-refurbished-1": {
+    "name": "Apple iPhone 15 Pro Max 256GB 5G - Black Titanium (Good-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-iphone-15-pro-max-256gb-5g-black-titanium-good-refurbished-1",
+    "price": 1349.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPhone-15-Pro-Max-256GB-Natural-Titanium-MP-00034_25f52324-6d0e-4275-b64e-e88bc75fefff.jpg?v=1796738724",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-08T17:37:49Z"
+  },
+  "https://www.techcrazy.co.nz/products/apple-iphone-17-pro-max-256gb-5g-cosmic-orange-very-good-refurbished": {
+    "name": "Apple iPhone 17 Pro Max 256GB 5G - Cosmic Orange (Very Good-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-iphone-17-pro-max-256gb-5g-cosmic-orange-very-good-refurbished",
+    "price": 1899.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPhone-17-Pro-Max-256GB-5G-MP03995_330a1f0f-e103-4f7c-91da-813335e78068.jpg?v=1796738548",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-08T17:37:49Z"
+  },
+  "https://www.techcrazy.co.nz/products/apple-iphone-12-pro-max-512gb-5g-battery-100-pacific-blue-very-good-refurbished": {
+    "name": "Apple iPhone 12 Pro Max 512GB 5G Battery 100% - Pacific Blue (Very Good-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-iphone-12-pro-max-512gb-5g-battery-100-pacific-blue-very-good-refurbished",
+    "price": 844.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple_20iPhone_2012_20Pro_20Max_20128GB_205G_20MP_2002925_2001.jpg?v=1796715531",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-08T17:37:49Z"
+  },
+  "https://www.techcrazy.co.nz/products/apple-iphone-12-pro-max-256gb-5g-battery-100-gold-very-good-refurbished": {
+    "name": "Apple iPhone 12 Pro Max 256GB 5G Battery 100% - Gold (Very Good-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-iphone-12-pro-max-256gb-5g-battery-100-gold-very-good-refurbished",
+    "price": 696.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/iPhone12ProMax128GBGoldMP-03459_92550c0d-4fe2-4e28-a49b-69f6bdf379f3.jpg?v=1796714985",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-08T17:37:49Z"
+  },
+  "https://www.techcrazy.co.nz/products/apple-iphone-13-pro-max-256gb-5g-sierra-blue-good-refurbished": {
+    "name": "Apple iPhone 13 Pro Max 256GB 5G - Sierra Blue (Good-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-iphone-13-pro-max-256gb-5g-sierra-blue-good-refurbished",
+    "price": 924.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPhone-13-Pro-Max-MP-03374_d88be6eb-bac4-490f-a944-2ce921cd72de.jpg?v=1796714804",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-08T17:37:49Z"
+  },
+  "https://www.techcrazy.co.nz/products/apple-iphone-14-pro-max-512gb-5g-space-black-very-good-refurbished": {
+    "name": "Apple iPhone 14 Pro Max 512GB 5G - Space Black (Very Good-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-iphone-14-pro-max-512gb-5g-space-black-very-good-refurbished",
+    "price": 1222.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPhone-14-Pro-Max-128GB-Space-Black-MP-03641_80c3d74e-6da7-442a-8982-79aaaf0cf8ee.jpg?v=1796714657",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-08T17:37:49Z"
+  },
+  "https://www.techcrazy.co.nz/products/apple-iphone-13-pro-max-256gb-5g-silver-acceptable-refurbished": {
+    "name": "Apple iPhone 13 Pro Max 256GB 5G - Silver (Acceptable-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-iphone-13-pro-max-256gb-5g-silver-acceptable-refurbished",
+    "price": 766.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPhone-13-Pro-Max-5G-256GB-MP-03558_b65beed9-94f2-4ad0-a3a6-2c3c57d5ae4e.jpg?v=1796714490",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-08T17:37:49Z"
+  },
+  "https://www.techcrazy.co.nz/products/apple-iphone-13-pro-max-1tb-5g-battery-100-sierra-blue-very-good-refurbished": {
+    "name": "Apple iPhone 13 Pro Max 1TB 5G Battery 100% - Sierra Blue (Very Good-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-iphone-13-pro-max-1tb-5g-battery-100-sierra-blue-very-good-refurbished",
+    "price": 1198.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/AppleiPhone13ProMax512GB5GMP03664_7f5b7255-0d24-4577-9590-fe2dfe39ab64.png?v=1796714279",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-08T17:37:49Z"
+  },
+  "https://www.techcrazy.co.nz/products/apple-iphone-13-pro-256gb-5g-battery-100-silver-very-good-refurbished": {
+    "name": "Apple iPhone 13 Pro 256GB 5G Battery 100% - Silver (Very Good-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-iphone-13-pro-256gb-5g-battery-100-silver-very-good-refurbished",
+    "price": 824.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPhone-13-Pro-256GB-5G-Silver-MP00850.jpg?v=1796714067",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-08T17:37:49Z"
+  },
+  "https://www.techcrazy.co.nz/products/samsung-galaxy-a53-6gb-128gb-5g-white-good-pre-owned": {
+    "name": "Samsung Galaxy A53 6GB 128GB 5G - White (Good-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/samsung-galaxy-a53-6gb-128gb-5g-white-good-pre-owned",
+    "price": 344.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Samsung-Galaxy-A53-6GB-128GB-5G---White-MP05902.jpg?v=1796713030",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-08T17:37:49Z"
   }
 }
