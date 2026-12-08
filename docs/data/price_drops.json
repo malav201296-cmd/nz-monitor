@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "name": "iPad Air 4 10.9 inch 256GB Wi-Fi Blue  Excellent",
+    "url": "https://hotspotelectronics.co.nz/products/ipad-air-4-10-9-inch-256gb-wi-fi-blue-excellent",
+    "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/SKY-image-0.webp?v=1749623511",
+    "site": "Hotspot Electronics",
+    "old_price": 659.99,
+    "new_price": 649.99,
+    "saving": 10.0,
+    "saving_pct": 1.5,
+    "date_first_seen": "2026-08-02T08:07:09Z",
+    "detected_at": "2026-12-08T05:57:16Z"
+  },
+  {
+    "name": "Apple iPad 11-inch with A16 Chip 128GB WiFi - Blue Excellent",
+    "url": "https://hotspotelectronics.co.nz/products/apple-ipad-11-inch-with-a16-chip-128gb-wifi-blue-excellent",
+    "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/N238632_0_5ae80094-553e-4908-a45a-241316dbeabf.webp?v=1755499542",
+    "site": "Hotspot Electronics",
+    "old_price": 749.99,
+    "new_price": 719.99,
+    "saving": 30.0,
+    "saving_pct": 4.0,
+    "date_first_seen": "2026-08-27T05:55:15Z",
+    "detected_at": "2026-12-08T05:57:16Z"
+  }
+]
