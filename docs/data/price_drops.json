@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "name": "Apple iPad 10.9\" Gen 10 64GB Yellow  Wifi  Excellent",
+    "url": "https://hotspotelectronics.co.nz/products/apple-ipad-10-9-gen-10-64gb-yellow-wifi-excellent",
+    "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/417289b3ab2fea09e7df41c62c11d91a-md.jpg?v=1754460002",
+    "site": "Hotspot Electronics",
+    "old_price": 649.99,
+    "new_price": 629.99,
+    "saving": 20.0,
+    "saving_pct": 3.1,
+    "date_first_seen": "2026-08-02T08:07:09Z",
+    "detected_at": "2026-12-10T12:11:50Z"
+  },
+  {
+    "name": "OPPO A18 Dual SIM 4GB+128GB Glowing Blue Brand New",
+    "url": "https://hotspotelectronics.co.nz/products/oppo-a18-dual-sim-4gb-128gb-glowing-blue-brand-new",
+    "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/MPHOPP725911__1.jpg?v=1736039387",
+    "site": "Hotspot Electronics",
+    "old_price": 199.99,
+    "new_price": 189.99,
+    "saving": 10.0,
+    "saving_pct": 5.0,
+    "date_first_seen": "2026-07-27T09:33:35Z",
+    "detected_at": "2026-12-10T12:11:50Z"
+  },
+  {
+    "name": "OPPO A18 Dual SIM 4GB+128GB Glowing Black Brand New",
+    "url": "https://hotspotelectronics.co.nz/products/oppo-a18-dual-sim-4gb-128gb-glowing-black-brand-new",
+    "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/MPHOPP725910__1.jpg?v=1746144246",
+    "site": "Hotspot Electronics",
+    "old_price": 199.99,
+    "new_price": 189.99,
+    "saving": 10.0,
+    "saving_pct": 5.0,
+    "date_first_seen": "2026-07-27T09:33:35Z",
+    "detected_at": "2026-12-10T12:11:50Z"
+  }
+]
