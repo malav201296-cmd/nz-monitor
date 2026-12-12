@@ -762,7 +762,7 @@
   "https://hotspotelectronics.co.nz/products/apple-ipad-5-32gb-wi-fi-cellular-space-grey-excellent": {
     "name": "iPad 5 32GB Wi-Fi & Cellular Silver Excellent",
     "url": "https://hotspotelectronics.co.nz/products/apple-ipad-5-32gb-wi-fi-cellular-space-grey-excellent",
-    "price": 179.99,
+    "price": 189.99,
     "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/SIL-image-0_c64c95f2-07ef-44bb-8089-926b1c9f6eae.webp?v=1706852778",
     "site": "Hotspot Electronics",
     "date_first_seen": "2026-06-06T05:24:57Z"
@@ -770,7 +770,7 @@
   "https://hotspotelectronics.co.nz/products/ipad-5-32gb-wi-fi-space-grey-excellent-copy": {
     "name": "iPad 5 32GB Wi-Fi / Cellular  Space Grey Excellent",
     "url": "https://hotspotelectronics.co.nz/products/ipad-5-32gb-wi-fi-space-grey-excellent-copy",
-    "price": 179.99,
+    "price": 189.99,
     "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/iPad-5-32GB-Wi-Fi-Cellular-Space-Grey-Excellent.webp?v=1737027032",
     "site": "Hotspot Electronics",
     "date_first_seen": "2026-06-06T05:24:57Z"
@@ -2434,7 +2434,7 @@
   "https://hotspotelectronics.co.nz/products/screen-repair": {
     "name": "Repair",
     "url": "https://hotspotelectronics.co.nz/products/screen-repair",
-    "price": 130.0,
+    "price": 950.0,
     "image": "",
     "site": "Hotspot Electronics",
     "date_first_seen": "2026-06-06T05:24:57Z"
@@ -55618,7 +55618,7 @@
   "https://hotspotelectronics.co.nz/products/ipad-6-128gb-wifi-cellular-space-grey-excellent": {
     "name": "IPad 6 128GB Wi-Fi & Cellular Space Grey Excellent",
     "url": "https://hotspotelectronics.co.nz/products/ipad-6-128gb-wifi-cellular-space-grey-excellent",
-    "price": 249.99,
+    "price": 229.99,
     "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/image_1_a99b24ba-40e6-489a-bd59-2878ab49e4b5.webp?v=1687480609",
     "site": "Hotspot Electronics",
     "date_first_seen": "2026-08-02T08:07:09Z"
@@ -55634,7 +55634,7 @@
   "https://hotspotelectronics.co.nz/products/apple-ipad-5-32gb-wi-fi-space-grey-excellent-1": {
     "name": "Apple iPad 5 32GB Wi-Fi Space Grey Excellent",
     "url": "https://hotspotelectronics.co.nz/products/apple-ipad-5-32gb-wi-fi-space-grey-excellent-1",
-    "price": 169.99,
+    "price": 179.99,
     "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/Apple-iPad-5-32GB-Wi-Fi-Space-Grey-Excellent.webp?v=1737026817",
     "site": "Hotspot Electronics",
     "date_first_seen": "2026-08-02T08:07:09Z"
@@ -65934,5 +65934,21 @@
     "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPhone-16-Pro-256GB-5G-MP-00205_382df94f-76c8-46a9-ad37-312c508da7a2.jpg?v=1796922526",
     "site": "TechCrazy",
     "date_first_seen": "2026-12-11T08:45:48Z"
+  },
+  "https://hotspotelectronics.co.nz/products/ipad-5-32gb-wi-fi-silver-excellent": {
+    "name": "iPad 5 32GB Wi-Fi Silver Excellent",
+    "url": "https://hotspotelectronics.co.nz/products/ipad-5-32gb-wi-fi-silver-excellent",
+    "price": 179.99,
+    "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/SIL-image-0_c64c95f2-07ef-44bb-8089-926b1c9f6eae.webp?v=1706852778",
+    "site": "Hotspot Electronics",
+    "date_first_seen": "2026-12-12T21:19:06Z"
+  },
+  "https://hotspotelectronics.co.nz/products/ipad-5-32gb-wi-fi-gold": {
+    "name": "iPad 5 32GB Wi-Fi Gold",
+    "url": "https://hotspotelectronics.co.nz/products/ipad-5-32gb-wi-fi-gold",
+    "price": 179.99,
+    "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/GOL-image-0_8fa04e48-1c0e-4557-8198-1097fd461402.webp?v=1742340748",
+    "site": "Hotspot Electronics",
+    "date_first_seen": "2026-12-12T21:19:06Z"
   }
 }
