@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "name": "Apple iPhone XS 256GB black Excellent",
+    "url": "https://hotspotelectronics.co.nz/products/apple-iphone-xs-256gb-black-excellent",
+    "price": 339.99,
+    "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/iphone-xs-space-gray.jpg?v=1684298472",
+    "site": "Hotspot Electronics",
+    "date_first_seen": "2026-12-14T02:58:02Z"
+  },
+  {
+    "name": "Apple iPhone 12 64GB Purple Excellent",
+    "url": "https://hotspotelectronics.co.nz/products/apple-iphone-12-64gb-blue-excellent",
+    "price": 469.99,
+    "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/Apple-iPhone-12-64GB-Purple-Excellent.webp?v=1736962870",
+    "site": "Hotspot Electronics",
+    "date_first_seen": "2026-12-14T02:58:02Z"
+  }
+]
