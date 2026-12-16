@@ -1,38 +1,62 @@
 [
   {
-    "name": "Apple iPhone 13 Pro Max 256GB 5G - Sierra Blue (Good-Refurbished)",
-    "url": "https://www.techcrazy.co.nz/products/apple-iphone-13-pro-max-256gb-5g-sierra-blue-good-refurbished",
-    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPhone-13-Pro-Max-MP-03374_d88be6eb-bac4-490f-a944-2ce921cd72de.jpg?v=1796714804",
-    "site": "TechCrazy",
-    "old_price": 924.0,
-    "new_price": 888.0,
-    "saving": 36.0,
-    "saving_pct": 3.9,
-    "date_first_seen": "2026-12-08T17:37:49Z",
-    "detected_at": "2026-12-15T18:28:37Z"
-  },
-  {
-    "name": "Samsung Galaxy A06  5G Hard TPU Case Clear",
-    "url": "https://www.techcrazy.co.nz/products/samsung-galaxy-a06-tpu-case-clear",
-    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Samsung-Galaxy-A06--5G-Hard-TPU-Case-Clear-MBA-01253.jpg?v=1788397126",
-    "site": "TechCrazy",
-    "old_price": 29.0,
-    "new_price": 9.0,
+    "name": "Apple iPhone 11 64GB White Excellent (BATTERY 100%)",
+    "url": "https://hotspotelectronics.co.nz/products/apple-iphone-11-64gb-white-excellent",
+    "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/Apple-iPhone-11-64GB-White-Excellent_e9a63ecb-006a-4c01-af65-172de9e29bc9.webp?v=1739014531",
+    "site": "Hotspot Electronics",
+    "old_price": 399.99,
+    "new_price": 379.99,
     "saving": 20.0,
-    "saving_pct": 69.0,
-    "date_first_seen": "2026-06-06T05:35:30Z",
-    "detected_at": "2026-12-15T18:28:37Z"
+    "saving_pct": 5.0,
+    "date_first_seen": "2026-06-06T05:24:57Z",
+    "detected_at": "2026-12-16T10:38:56Z"
   },
   {
-    "name": "Samsung Galaxy A05 / A06 4G/5G Tempered Glass",
-    "url": "https://www.techcrazy.co.nz/products/samsung-galaxy-a05-tempered-glass",
-    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Samsung-Galaxy-A05-Tempered-Glass-MBA-02444.jpg?v=1711344174",
+    "name": "Samsung Galaxy S23 128GB Graphite Excellent",
+    "url": "https://hotspotelectronics.co.nz/products/samsung-galaxy-s23-128gb-graphite-excellent",
+    "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/BLA-image-0_d41ecb40-2aa3-4e07-93d2-c500f6275f3d.webp?v=1706846954",
+    "site": "Hotspot Electronics",
+    "old_price": 699.99,
+    "new_price": 669.99,
+    "saving": 30.0,
+    "saving_pct": 4.3,
+    "date_first_seen": "2026-08-02T01:55:26Z",
+    "detected_at": "2026-12-16T10:38:56Z"
+  },
+  {
+    "name": "Samsung The Freestyle Portable FHD Smart Projector (Gen-2) - (Brand New)",
+    "url": "https://www.techcrazy.co.nz/products/samsung-the-freestyle-portable-fhd-smart-projector-gen-2-sp-lff3claxxnz",
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Samsung-The-Freestyle-Portable-FHD-Smart-Projector-HE-00375_441a10ba-b61e-44e7-ae76-3d0126b6c991.jpg?v=1715322105",
     "site": "TechCrazy",
-    "old_price": 19.0,
-    "new_price": 9.0,
-    "saving": 10.0,
-    "saving_pct": 52.6,
+    "old_price": 999.0,
+    "new_price": 929.0,
+    "saving": 70.0,
+    "saving_pct": 7.0,
+    "date_first_seen": "2026-12-02T09:49:07Z",
+    "detected_at": "2026-12-16T10:38:56Z"
+  },
+  {
+    "name": "Apple iPhone 13 256GB 5G - Midnight (Good-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-iphone-13-256gb-good-condition",
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/AppleiPhone13256GB5G-MidnightMP03569.png?v=1756017834",
+    "site": "TechCrazy",
+    "old_price": 699.0,
+    "new_price": 646.0,
+    "saving": 53.0,
+    "saving_pct": 7.6,
     "date_first_seen": "2026-06-06T05:35:30Z",
-    "detected_at": "2026-12-15T18:28:37Z"
+    "detected_at": "2026-12-16T10:38:56Z"
+  },
+  {
+    "name": "Apple iPhone 13 256GB 5G - Blue (Very Good-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-iphone-13-256gb-very-good-condition",
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/products/Apple-iPhone-13-256GB-Blue-MP-02856.jpg?v=1690440701",
+    "site": "TechCrazy",
+    "old_price": 1399.0,
+    "new_price": 688.0,
+    "saving": 711.0,
+    "saving_pct": 50.8,
+    "date_first_seen": "2026-06-06T05:35:30Z",
+    "detected_at": "2026-12-16T10:38:56Z"
   }
 ]

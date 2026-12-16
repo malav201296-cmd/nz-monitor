@@ -1,10 +1,26 @@
 [
   {
-    "name": "Apple iPhone 14 256GB Midnight Black Good Condition",
-    "url": "https://hotspotelectronics.co.nz/products/apple-iphone-14-256gb-midnight-black-good-condition",
-    "price": 699.99,
-    "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/Apple-iPhone-14-128GB-Midnight-Black-Excellent.webp?v=1738931104",
-    "site": "Hotspot Electronics",
-    "date_first_seen": "2026-12-15T18:28:37Z"
+    "name": "Apple iPhone 14 Plus 256GB 5G Battery 100% - Purple (Good-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-iphone-14-plus-256gb-5g-battery-100-purple-good-refurbished",
+    "price": 899.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPhone-14-Plus-128GB-MP-00071_7f7f2546-494f-4c48-8509-9716688d698b.jpg?v=1797385268",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-16T10:38:56Z"
+  },
+  {
+    "name": "Apple iPhone 13 128GB 5G Battery 100% - Blue (Good-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-iphone-13-128gb-5g-battery-100-blue-good-refurbished",
+    "price": 596.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPhone-13-128GB-5G-MP-03514_836e3679-686f-40f9-ae7e-3a86bc509d41.jpg?v=1797384977",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-16T10:38:56Z"
+  },
+  {
+    "name": "Apple iPhone 13 Mini 128GB 5G Battery 100% - Blue (Very Good-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-iphone-13-mini-128gb-5g-battery-100-blue-very-good-refurbished",
+    "price": 484.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPhone-13-Mini-128GB-5G-MP-00056_5546bf68-81d6-4c42-975c-8a729458b5fb.jpg?v=1797381011",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-16T10:38:56Z"
   }
 ]
