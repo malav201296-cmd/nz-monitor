@@ -1,1 +1,86 @@
-[]
+[
+  {
+    "name": "HOCO DS67 Bluetooth Speaker 600W With 2 mics - BRAND NEW",
+    "url": "https://hotspotelectronics.co.nz/products/hoco-ds67-bluetooth-speaker-600w-with-2-mics-brand-new",
+    "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/1_600x_a6db9310-c9c4-4c83-bdd3-ddce1860bb36.webp?v=1764124132",
+    "site": "Hotspot Electronics",
+    "old_price": 169.99,
+    "new_price": 149.99,
+    "saving": 20.0,
+    "saving_pct": 11.8,
+    "date_first_seen": "2026-08-26T06:32:21Z",
+    "detected_at": "2026-12-17T03:58:40Z"
+  },
+  {
+    "name": "Apple iPhone 14 Plus 256GB 5G Battery 100% - Purple (Good-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-iphone-14-plus-256gb-5g-battery-100-purple-good-refurbished",
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPhone-14-Plus-128GB-MP-00071_7f7f2546-494f-4c48-8509-9716688d698b.jpg?v=1797385268",
+    "site": "TechCrazy",
+    "old_price": 899.0,
+    "new_price": 744.0,
+    "saving": 155.0,
+    "saving_pct": 17.2,
+    "date_first_seen": "2026-12-16T10:38:56Z",
+    "detected_at": "2026-12-17T03:58:40Z"
+  },
+  {
+    "name": "Apple iPhone 13 128GB 5G Battery 100% - Blue (Good-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-iphone-13-128gb-5g-battery-100-blue-good-refurbished",
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPhone-13-128GB-5G-MP-03514_836e3679-686f-40f9-ae7e-3a86bc509d41.jpg?v=1797384977",
+    "site": "TechCrazy",
+    "old_price": 596.0,
+    "new_price": 586.0,
+    "saving": 10.0,
+    "saving_pct": 1.7,
+    "date_first_seen": "2026-12-16T10:38:56Z",
+    "detected_at": "2026-12-17T03:58:40Z"
+  },
+  {
+    "name": "Apple iPhone 14 Pro Max 128GB 5G Battery 100% - Deep Purple (Very Good-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-iphone-14-pro-max-128gb-5g-battery-100-deep-purple-very-good-reconditioned",
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/AppleiPhone14ProMax128GB5G-DeepPurpleMP03414_911f072a-e304-4612-ad8e-3a3fe958e154.png?v=1776922538",
+    "site": "TechCrazy",
+    "old_price": 1099.0,
+    "new_price": 1044.0,
+    "saving": 55.0,
+    "saving_pct": 5.0,
+    "date_first_seen": "2026-06-06T05:24:57Z",
+    "detected_at": "2026-12-17T03:58:40Z"
+  },
+  {
+    "name": "Apple iPhone 13 128GB 5G Battery 100% - Midnight (Acceptable-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-iphone-13-128gb-5g-battery-100-midnight-acceptable-reconditioned",
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/AppleiPhone13128GB5GBattery100-MidnightMP02319_7908fe59-9b2b-46dc-a672-a3cbb26106cf.png?v=1776935628",
+    "site": "TechCrazy",
+    "old_price": 554.0,
+    "new_price": 544.0,
+    "saving": 10.0,
+    "saving_pct": 1.8,
+    "date_first_seen": "2026-06-06T05:24:57Z",
+    "detected_at": "2026-12-17T03:58:40Z"
+  },
+  {
+    "name": "Apple iPhone 14 Pro Max 256GB 5G Battery 100% - Deep Purple (Very Good-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-iphone-14-pro-max-256gb-5g-battery-100-deep-purple-very-good-reconditioned",
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/AppleiPhone14ProMax256GBMP-02845_393af5be-37e6-4493-8ed4-7bb1c42bf017.jpg?v=1765776720",
+    "site": "TechCrazy",
+    "old_price": 1199.0,
+    "new_price": 1124.0,
+    "saving": 75.0,
+    "saving_pct": 6.3,
+    "date_first_seen": "2026-06-06T05:24:57Z",
+    "detected_at": "2026-12-17T03:58:40Z"
+  },
+  {
+    "name": "Apple iPhone 13 128GB 5G Battery 100% - Midnight (Good-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-iphone-13-128gb-5g-battery-100-midnight-good-reconditioned",
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/AppleiPhone13128GB5GBattery100-MidnightMP02319.png?v=1776935548",
+    "site": "TechCrazy",
+    "old_price": 599.0,
+    "new_price": 586.0,
+    "saving": 13.0,
+    "saving_pct": 2.2,
+    "date_first_seen": "2026-06-06T05:24:57Z",
+    "detected_at": "2026-12-17T03:58:40Z"
+  }
+]
