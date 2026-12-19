@@ -54546,7 +54546,7 @@
   "https://hotspotelectronics.co.nz/products/apple-iphone-13-pro-max-128gb-space-grey-excellent": {
     "name": "Apple iPhone 13 Pro Max 128GB Graphite Excellent",
     "url": "https://hotspotelectronics.co.nz/products/apple-iphone-13-pro-max-128gb-space-grey-excellent",
-    "price": 950.0,
+    "price": 899.99,
     "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/Apple_iPhone_13_Pro_128GB_Space_Grey_Excellent_36193d63-fc2b-4982-a1e0-dc068d984b8d.webp?v=1739016648",
     "site": "Hotspot Electronics",
     "date_first_seen": "2026-08-02T01:55:26Z"
@@ -66198,5 +66198,21 @@
     "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/N208254_0_19a2249e-cd56-40b9-8e32-6a143498e6be.webp?v=1721093414",
     "site": "Hotspot Electronics",
     "date_first_seen": "2026-12-18T03:19:36Z"
+  },
+  "https://hotspotelectronics.co.nz/products/apple-iphone-13-pro-max-512gb-alpine-green-excellent": {
+    "name": "Apple iPhone 13 Pro Max 512GB Alpine Green Excellent",
+    "url": "https://hotspotelectronics.co.nz/products/apple-iphone-13-pro-max-512gb-alpine-green-excellent",
+    "price": 999.99,
+    "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/13pro-Alpine-green.jpg?v=1748579067",
+    "site": "Hotspot Electronics",
+    "date_first_seen": "2026-12-19T11:15:16Z"
+  },
+  "https://hotspotelectronics.co.nz/products/apple-iphone-15-256gb-blue-excellent": {
+    "name": "Apple iPhone 15 256GB Blue Excellent",
+    "url": "https://hotspotelectronics.co.nz/products/apple-iphone-15-256gb-blue-excellent",
+    "price": 999.99,
+    "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/Apple-iPhone-15-128GB-Blue-Excellent_64c4fda4-0ca9-443f-a69a-c3c8f1b3f43e.webp?v=1738999164",
+    "site": "Hotspot Electronics",
+    "date_first_seen": "2026-12-19T11:15:16Z"
   }
 }
