@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "name": "Apple iPhone 16 Pro Max 256GB Black Titanium  Excellent",
+    "url": "https://hotspotelectronics.co.nz/products/apple-iphone-16-pro-max-256gb-black-titanium-excellent",
+    "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/BLA-image-0_1_9d04b92f-2e6e-4afd-80a6-0fa4a9014d8d.webp?v=1748563614",
+    "site": "Hotspot Electronics",
+    "old_price": 1649.99,
+    "new_price": 1599.99,
+    "saving": 50.0,
+    "saving_pct": 3.0,
+    "date_first_seen": "2026-07-16T01:49:18Z",
+    "detected_at": "2026-12-21T03:16:15Z"
+  },
+  {
+    "name": "Apple iPhone 15 Plus 128GB Pink Excellent",
+    "url": "https://hotspotelectronics.co.nz/products/apple-iphone-15-pro-max-256gb-natural-titanium-excellent-copy",
+    "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/PIN-image-0_6d93d9b1-451b-4c9d-8850-1530e92bfe4c.webp?v=1716513804",
+    "site": "Hotspot Electronics",
+    "old_price": 1049.99,
+    "new_price": 999.99,
+    "saving": 50.0,
+    "saving_pct": 4.8,
+    "date_first_seen": "2026-06-22T17:56:22Z",
+    "detected_at": "2026-12-21T03:16:15Z"
+  },
+  {
+    "name": "Apple iPhone 15 256GB Blue Excellent",
+    "url": "https://hotspotelectronics.co.nz/products/apple-iphone-15-256gb-blue-excellent",
+    "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/Apple-iPhone-15-128GB-Blue-Excellent_64c4fda4-0ca9-443f-a69a-c3c8f1b3f43e.webp?v=1738999164",
+    "site": "Hotspot Electronics",
+    "old_price": 999.99,
+    "new_price": 919.99,
+    "saving": 80.0,
+    "saving_pct": 8.0,
+    "date_first_seen": "2026-12-19T11:15:16Z",
+    "detected_at": "2026-12-21T03:16:15Z"
+  },
+  {
+    "name": "Apple MacBook Air 13 M2 Chip with 8GB-RAM 256GB-SSD Excellent",
+    "url": "https://hotspotelectronics.co.nz/products/apple-macbook-air-13-m3-chip-with-8gb-ram-256gb-ssd-excellent-copy",
+    "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/NBKAPP351351214__1.jpg?v=1788315781",
+    "site": "Hotspot Electronics",
+    "old_price": 1299.99,
+    "new_price": 1239.99,
+    "saving": 60.0,
+    "saving_pct": 4.6,
+    "date_first_seen": "2026-09-02T10:14:31Z",
+    "detected_at": "2026-12-21T03:16:15Z"
+  }
+]

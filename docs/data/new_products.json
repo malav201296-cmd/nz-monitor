@@ -1,10 +1,66 @@
 [
   {
-    "name": "Apple iPhone 14 512GB 5G E-SIM - Red (Acceptable-Refurbished)",
-    "url": "https://www.techcrazy.co.nz/products/apple-iphone-14-512gb-5g-e-sim-red-acceptable-refurbished",
-    "price": 799.0,
-    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple_20iPhone_2014_20128GB_205G_20MP_2002314_201_01f30ced-d7f6-48d9-9cdd-d8fb517ce527.jpg?v=1797783407",
+    "name": "Apple iPhone 11 Pro Max 64GB Space Grey Excellent",
+    "url": "https://hotspotelectronics.co.nz/products/apple-iphone-11-pro-max-64gb-space-grey-excellent-1",
+    "price": 549.99,
+    "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/1-1fa547108d-iphone11pro-black-ressize.webp?v=1785972260",
+    "site": "Hotspot Electronics",
+    "date_first_seen": "2026-12-21T03:16:15Z"
+  },
+  {
+    "name": "MacBook Air 13-inch M1 Chip with 256GB 8GB RAM  Excellent",
+    "url": "https://hotspotelectronics.co.nz/products/macbook-air-13-inch-m1-chip-with-256gb-8gb-ram-excellent",
+    "price": 879.99,
+    "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/refurb-mbp13-space-m1-2020_GEO_NZ-600x600.jpg?v=1796597594",
+    "site": "Hotspot Electronics",
+    "date_first_seen": "2026-12-21T03:16:15Z"
+  },
+  {
+    "name": "Apple Macbook pro 13 inch 2020 M1 8/256GB TouchBar Excellent",
+    "url": "https://hotspotelectronics.co.nz/products/apple-macbook-pro-13-inch-2020-m1-8-256gb-touchbar-excellent",
+    "price": 919.99,
+    "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/m1-macbook-pro-pp-header-600x563.png?v=1797821875",
+    "site": "Hotspot Electronics",
+    "date_first_seen": "2026-12-21T03:16:15Z"
+  },
+  {
+    "name": "Apple iPhone 12 Mini 128GB 5G Battery 100% - Red (Good-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-iphone-12-mini-128gb-5g-battery-100-red-good-refurbished",
+    "price": 499.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPhone-12-Mini-64GB-RED-MP-02832_7c467581-a839-436c-a61b-3b9363cb65db.jpg?v=1797814918",
     "site": "TechCrazy",
-    "date_first_seen": "2026-12-20T20:56:08Z"
+    "date_first_seen": "2026-12-21T03:16:15Z"
+  },
+  {
+    "name": "Samsung Galaxy Tab A11 4GB 64GB Wifi Only - Silver (Brand New) + Bluetooth Headset W46 + Kids Smart Watch Y108 (Bundle)",
+    "url": "https://www.techcrazy.co.nz/products/samsung-galaxy-tab-a11-4gb-64gb-wifi-only-silver-brand-new-bluetooth-headset-kids-smart-watch-bundle",
+    "price": 399.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Samsung-Galaxy-Tab-A11-4GB-64GB-BDL00181.jpg?v=1797814730",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-21T03:16:15Z"
+  },
+  {
+    "name": "Samsung Galaxy Tab A11 (2025) 8.7-inch 4GB 64GB Cellular 4G - Silver (Brand New) + Tempered Glass + Shockproof Case + Stylus Pen (GM116) + Bluetooth Headset W46 (Bundle)",
+    "url": "https://www.techcrazy.co.nz/products/samsung-galaxy-tab-a11-2025-8-7-inch-4gb-64gb-cellular-4g-silver-brand-new-tempered-glass-shockproof-case-stylus-pen-bluetooth-headset-bundle",
+    "price": 399.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Samsung-Galaxy-Tab-A11-_2025_--BDL00180.jpg?v=1797814414",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-21T03:16:15Z"
+  },
+  {
+    "name": "Hoco Micro SD Card & USB Drive - MicroSD 128GB",
+    "url": "https://www.techcrazy.co.nz/products/hoco-micro-sd-card-usb-drive-microsd-128gb",
+    "price": 0.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Hoco-Micro-SD-Card-_-USB-Drive---MicroSD-128GB-MC00029.jpg?v=1797814011",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-21T03:16:15Z"
+  },
+  {
+    "name": "Samsung Galaxy Tab A11 (2025) 8.7-inch 4GB 64GB Cellular 4G - Gray (Brand New) + Tempered Glass + Shockproof Case + Stylus Pen (GM116) + Bluetooth Headset W46 (Bundle)",
+    "url": "https://www.techcrazy.co.nz/products/samsung-galaxy-tab-a11-2025-8-7-inch-4gb-64gb-cellular-4g-gray-brand-new-tempered-glass-shockproof-case-stylus-pen-bluetooth-headset-bundle",
+    "price": 399.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Samsung-Galaxy-Tab-A11-_2025_--BDL00179.jpg?v=1797814199",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-21T03:16:15Z"
   }
 ]
