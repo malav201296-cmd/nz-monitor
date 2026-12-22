@@ -5714,7 +5714,7 @@
   "https://www.techcrazy.co.nz/products/apple-watch-series-se-2-2022-gps-40mm-aluminium-with-white-band-silver-good-pre-owned": {
     "name": "Apple Watch Series SE 2 2022 GPS 40MM Aluminium with White Band - Silver (Good-Refurbished)",
     "url": "https://www.techcrazy.co.nz/products/apple-watch-series-se-2-2022-gps-40mm-aluminium-with-white-band-silver-good-pre-owned",
-    "price": 299.0,
+    "price": 349.0,
     "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-Watch-Series-SE-2-2022-GPS-40MM-WE00517.jpg?v=1777543002",
     "site": "TechCrazy",
     "date_first_seen": "2026-06-06T05:24:57Z"
@@ -6144,7 +6144,7 @@
     "date_first_seen": "2026-06-06T05:24:57Z"
   },
   "https://www.techcrazy.co.nz/products/apple-watch-series-8-45mm-gps-aluminium-with-blue-sport-band-midnight-good-pre-owned-1": {
-    "name": "Apple Watch Series 8 45MM GPS Aluminium With Blue Sport Band - Midnight (Good-Refurbished)",
+    "name": "Apple Watch Series 8 45MM GPS Aluminium With Blue Sport Band - Midnight (Acceptable-Refurbished)",
     "url": "https://www.techcrazy.co.nz/products/apple-watch-series-8-45mm-gps-aluminium-with-blue-sport-band-midnight-good-pre-owned-1",
     "price": 499.0,
     "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-Watch-Series-8-45MM-GPS-Aluminium-With-Blue-Sport-Band---Midnight--WE00161-1_d4a91f84-9845-479c-bd2e-41cdcd607d6d.jpg?v=1768979077",
@@ -66274,7 +66274,7 @@
   "https://www.techcrazy.co.nz/products/hoco-micro-sd-card-usb-drive-microsd-128gb": {
     "name": "Hoco Micro SD Card & USB Drive - MicroSD 128GB",
     "url": "https://www.techcrazy.co.nz/products/hoco-micro-sd-card-usb-drive-microsd-128gb",
-    "price": 0.0,
+    "price": 79.0,
     "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Hoco-Micro-SD-Card-_-USB-Drive---MicroSD-128GB-MC00029.jpg?v=1797814011",
     "site": "TechCrazy",
     "date_first_seen": "2026-12-21T03:16:15Z"
@@ -66446,5 +66446,133 @@
     "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Artistry-Mag-Shield-Case-For-Apple-iPhone-12-Pro-Max---Clear-MBA00994.jpg?v=1797920783",
     "site": "TechCrazy",
     "date_first_seen": "2026-12-22T13:13:32Z"
+  },
+  "https://www.techcrazy.co.nz/products/artistry-mag-armor-maverick-case-for-apple-iphone-16-pro-case-black": {
+    "name": "Artistry Mag Armor Maverick Case For Apple iPhone 16 Pro -  Black",
+    "url": "https://www.techcrazy.co.nz/products/artistry-mag-armor-maverick-case-for-apple-iphone-16-pro-case-black",
+    "price": 19.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Artistry-Mag-Armor-Maverick-Case-For-Apple-iPhone-16-Pro-Case----Black-MBP02382.jpg?v=1797960018",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-22T22:38:43Z"
+  },
+  "https://www.techcrazy.co.nz/products/apple-iphone-12-64gb-5g-battery-100-white-very-good-refurbished": {
+    "name": "Apple iPhone 12 64GB 5G Battery 100% - White (Very Good-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-iphone-12-64gb-5g-battery-100-white-very-good-refurbished",
+    "price": 499.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPhone-12-64GB-White-MP-03409_c643e7ea-2cbd-42da-bac0-0a04509f42e2.jpg?v=1797953964",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-22T22:38:43Z"
+  },
+  "https://www.techcrazy.co.nz/products/apple-iphone-11-pro-max-256gb-4g-battery-100-silver-acceptable-refurbished": {
+    "name": "Apple iPhone 11 Pro Max 256GB 4G Battery 100% - Silver (Acceptable-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-iphone-11-pro-max-256gb-4g-battery-100-silver-acceptable-refurbished",
+    "price": 599.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPhone-11-Pro-Max-64GB-MP03655_1e7e7004-df37-4e98-9ddb-2ea5bcf3e98f.jpg?v=1797953806",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-22T22:38:43Z"
+  },
+  "https://www.techcrazy.co.nz/products/apple-iphone-11-pro-max-256gb-4g-battery-100-midnight-green-acceptable-refurbished": {
+    "name": "Apple iPhone 11 Pro Max 256GB 4G Battery 100% - Midnight Green (Acceptable-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-iphone-11-pro-max-256gb-4g-battery-100-midnight-green-acceptable-refurbished",
+    "price": 599.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/AppleiPhone11ProMax256GB_AsNew-Condition_MP-02732_54c65950-36c5-4978-bbd4-54a089f16f3f.jpg?v=1797953638",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-22T22:38:43Z"
+  },
+  "https://www.techcrazy.co.nz/products/apple-iphone-11-pro-256gb-4g-battery-100-midnight-green-good-refurbished": {
+    "name": "Apple iPhone 11 Pro 256GB 4G Battery 100% - Midnight Green (Good-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-iphone-11-pro-256gb-4g-battery-100-midnight-green-good-refurbished",
+    "price": 699.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/AppleiPhone11ProMax256GB_AsNew-Condition_MP-02732_54dc3479-15f7-4618-b4fc-f030f99d3ae7.jpg?v=1797953499",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-22T22:38:43Z"
+  },
+  "https://www.techcrazy.co.nz/products/apple-iphone-12-pro-max-256gb-5g-battery-100-pacific-blue-acceptable-refurbished": {
+    "name": "Apple iPhone 12 Pro Max 256GB 5G Battery 100% - Pacific Blue (Acceptable-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-iphone-12-pro-max-256gb-5g-battery-100-pacific-blue-acceptable-refurbished",
+    "price": 699.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/AppleiPhone12ProMax256GB_Good-Condition_MP-02996_86eed598-3fc5-4dce-b54c-8f535192504f.jpg?v=1797953351",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-22T22:38:43Z"
+  },
+  "https://www.techcrazy.co.nz/products/apple-iphone-11-pro-256gb-4g-battery-100-gold-acceptable-refurbished": {
+    "name": "Apple iPhone 11 Pro 256GB 4G Battery 100% - Gold (Acceptable-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-iphone-11-pro-256gb-4g-battery-100-gold-acceptable-refurbished",
+    "price": 599.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/AppleiPhone11Pro64GB_VeryGood-Condition_MP-03315-1.jpg?v=1797953180",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-22T22:38:43Z"
+  },
+  "https://www.techcrazy.co.nz/products/apple-iphone-11-pro-64gb-4g-battery-100-space-gray-acceptable-refurbished": {
+    "name": "Apple iPhone 11 Pro 64GB 4G Battery 100% - Space Gray (Acceptable-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-iphone-11-pro-64gb-4g-battery-100-space-gray-acceptable-refurbished",
+    "price": 499.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPhone-11-Pro-64GB-Space-Gray-MP-03147.jpg?v=1797952973",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-22T22:38:43Z"
+  },
+  "https://www.techcrazy.co.nz/products/apple-iphone-11-pro-max-64gb-4g-battery-100-midnight-green-very-good-refurbished": {
+    "name": "Apple iPhone 11 Pro Max 64GB 4G Battery 100% - Midnight Green (Very Good-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-iphone-11-pro-max-64gb-4g-battery-100-midnight-green-very-good-refurbished",
+    "price": 549.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/AppleiPhone11ProMax256GB_AsNew-Condition_MP-02732_1ce01ce5-d9fe-4ac1-af78-b321d4e89840.jpg?v=1797952528",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-22T22:38:43Z"
+  },
+  "https://www.techcrazy.co.nz/products/apple-iphone-11-pro-64gb-4g-battery-100-midnight-green-very-good-refurbished": {
+    "name": "Apple iPhone 11 Pro 64GB 4G Battery 100% - Midnight Green (Very Good-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-iphone-11-pro-64gb-4g-battery-100-midnight-green-very-good-refurbished",
+    "price": 549.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/AppleiPhone11ProMax256GB_AsNew-Condition_MP-02732_31992b81-69ef-44dc-845f-9267f4f42a55.jpg?v=1797952401",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-22T22:38:43Z"
+  },
+  "https://www.techcrazy.co.nz/products/apple-iphone-11-64gb-4g-battery-100-black-acceptable-refurbished": {
+    "name": "Apple iPhone 11 64GB 4G Battery 100% - Black (Acceptable-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-iphone-11-64gb-4g-battery-100-black-acceptable-refurbished",
+    "price": 399.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPhone-11-64GB-MP-03677-A_ad343c7c-029e-44aa-aa94-cfc8b6acbba9.jpg?v=1797952186",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-22T22:38:43Z"
+  },
+  "https://www.techcrazy.co.nz/products/apple-iphone-11-64gb-4g-battery-100-green-very-good-refurbished": {
+    "name": "Apple iPhone 11 64GB 4G Battery 100% - Green (Very Good-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-iphone-11-64gb-4g-battery-100-green-very-good-refurbished",
+    "price": 499.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPhone-11-64GB-_Good-Condition_-MP-03232_c825e83e-9749-4d7d-8974-40fc9dd5679d.jpg?v=1797951750",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-22T22:38:43Z"
+  },
+  "https://www.techcrazy.co.nz/products/apple-iphone-11-64gb-4g-purple-acceptable-refurbished": {
+    "name": "Apple iPhone 11 64GB 4G - Purple (Acceptable-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-iphone-11-64gb-4g-purple-acceptable-refurbished",
+    "price": 379.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/AppleiPhone1164GBPurpleMP-03304_54c2117f-bd5e-4847-afd9-5fa7f16d9387.jpg?v=1797951550",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-22T22:38:43Z"
+  },
+  "https://www.techcrazy.co.nz/products/samsung-galaxy-s20-fe-6gb-128gb-4g-dual-sim-cloud-navy-good-refurbished-audio-sunglasses-di87-max-bluetooth-headset-w68-bundle": {
+    "name": "Samsung Galaxy S20 FE 6GB 128GB 4G Dual Sim - Cloud Navy (Good-Refurbished) + Audio Sunglasses (DI87 Max) + Bluetooth Headset (W68) (Bundle)",
+    "url": "https://www.techcrazy.co.nz/products/samsung-galaxy-s20-fe-6gb-128gb-4g-dual-sim-cloud-navy-good-refurbished-audio-sunglasses-di87-max-bluetooth-headset-w68-bundle",
+    "price": 378.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Samsung-Galaxy-S20-FE-6GB-128GB-BDL00182.jpg?v=1797945761",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-22T22:38:43Z"
+  },
+  "https://www.techcrazy.co.nz/products/apple-iphone-16-pro-max-512gb-5g-black-titanium-good-refurbished": {
+    "name": "Apple iPhone 16 Pro Max 512GB 5G - Black Titanium (Good-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-iphone-16-pro-max-512gb-5g-black-titanium-good-refurbished",
+    "price": 1699.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPhone-16-Pro-Max-256GB-MP-00216_acbd3cc1-a1cf-4c9e-88d1-266c77965953.jpg?v=1797945757",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-22T22:38:43Z"
+  },
+  "https://www.techcrazy.co.nz/products/wallet-case-for-apple-iphone-16-pro-max-rose-gold": {
+    "name": "Wallet Case for Apple iPhone 16 Pro Max - Rose Gold",
+    "url": "https://www.techcrazy.co.nz/products/wallet-case-for-apple-iphone-16-pro-max-rose-gold",
+    "price": 29.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPhone-16-Pro-Max-Wallet-Case---Rose-Gold-MBA-00046.jpg?v=1797945750",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-22T22:38:43Z"
   }
 }
