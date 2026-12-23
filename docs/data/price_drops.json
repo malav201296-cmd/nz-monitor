@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "name": "Apple iPad 6th Gen (2018) 9.7-inch 128GB Wifi Only - Space Gray (Acceptable-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-ipad-6th-gen-2018-9-7-inch-128gb-wifi-only-space-gray-acceptable-refurbished",
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple_20iPad_206_2032gb_20WiFi_20_20Cellular_203G4G_20CT_2000753_f87d100d-5138-4652-8657-f9c94b0ad9ae.jpg?v=1794884084",
+    "site": "TechCrazy",
+    "old_price": 239.0,
+    "new_price": 224.0,
+    "saving": 15.0,
+    "saving_pct": 6.3,
+    "date_first_seen": "2026-11-17T15:13:52Z",
+    "detected_at": "2026-12-23T04:08:24Z"
+  },
+  {
+    "name": "Apple iPad 8th Gen (2020) 10.2-inch 32GB Wifi Only - Space Grey (Acceptable-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-ipad-8th-gen-2020-10-2-inch-32gb-wifi-only-space-grey-acceptable-refurbished",
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPad-8-_2021_-128GB-Wifi-_-Cellular-4G-CT-03195_22f22f53-a9e4-416b-a79c-70105144dcd1.jpg?v=1787648291",
+    "site": "TechCrazy",
+    "old_price": 265.0,
+    "new_price": 244.0,
+    "saving": 21.0,
+    "saving_pct": 7.9,
+    "date_first_seen": "2026-08-25T12:29:44Z",
+    "detected_at": "2026-12-23T04:08:24Z"
+  },
+  {
+    "name": "Apple iPad 6th Gen (2018) 9.7-inch 128GB Wifi + Cellular 4G - Space Gray (Good-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-ipad-6-2018-9-7-inch-128gb-wifi-cellular-4g-good-pre-owned",
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple_20iPad_206_2032gb_20WiFi_20_20Cellular_203G4G_20CT_2000753_48e096e5-c269-4c9c-a733-a38b377c7426.jpg?v=1731043790",
+    "site": "TechCrazy",
+    "old_price": 299.0,
+    "new_price": 274.0,
+    "saving": 25.0,
+    "saving_pct": 8.4,
+    "date_first_seen": "2026-06-06T05:35:30Z",
+    "detected_at": "2026-12-23T04:08:24Z"
+  },
+  {
+    "name": "Apple iPad 6th Gen (2018) 9.7-inch 32GB Wifi Only - Space Gray (Good-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-ipad-6th-gen-32gb-wifi-only-good-pre-owned",
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/products/CT-03284_27e111f5-d7f5-49ff-8f63-adb84a1f9f8c.jpg?v=1709794377",
+    "site": "TechCrazy",
+    "old_price": 229.0,
+    "new_price": 216.0,
+    "saving": 13.0,
+    "saving_pct": 5.7,
+    "date_first_seen": "2026-06-06T05:35:30Z",
+    "detected_at": "2026-12-23T04:08:24Z"
+  },
+  {
+    "name": "Apple iPad 7th Gen (2019) 10.2-inch 128GB Wifi Only - Space Gray (Very Good-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-ipad-7th-gen-128gb-space-gray",
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPad-7th-Gen-32GB-Space-Grey-CT-00675_a931cbc8-e3c7-4113-869b-d4850b51c030.jpg?v=1778545699",
+    "site": "TechCrazy",
+    "old_price": 299.0,
+    "new_price": 298.0,
+    "saving": 1.0,
+    "saving_pct": 0.3,
+    "date_first_seen": "2026-06-06T05:35:30Z",
+    "detected_at": "2026-12-23T04:08:24Z"
+  }
+]
