@@ -54346,7 +54346,7 @@
   "https://hotspotelectronics.co.nz/products/apple-iphone-xr-white-64gb-excellent": {
     "name": "Apple iPhone XR White 64GB Excellent",
     "url": "https://hotspotelectronics.co.nz/products/apple-iphone-xr-white-64gb-excellent",
-    "price": 319.99,
+    "price": 299.99,
     "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/Apple-iPhone-XR-White-64GB-Excellent_c226c055-1d92-4564-a842-278888ef1864.webp?v=1739014713",
     "site": "Hotspot Electronics",
     "date_first_seen": "2026-08-02T01:55:26Z"
@@ -66694,5 +66694,53 @@
     "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/AppleiPhone14ProMax128GB5G-SpaceBlackMP03248_4116a817-149b-4394-b7b8-32e876a46762.png?v=1776923958",
     "site": "TechCrazy",
     "date_first_seen": "2026-12-23T12:54:19Z"
+  },
+  "https://www.techcrazy.co.nz/products/apple-ipad-6th-gen-2018-9-7-inch-32gb-wifi-cellular-4g-space-gray-very-good-refurbished-shockproof-case-tempered-glass-bluetooth-headset-w46-stylus-pen-gm116-bundle": {
+    "name": "Apple iPad 6th Gen (2018) 9.7-inch 32GB Wifi + Cellular 4G - Space Gray (Very Good-Refurbished) + Shockproof Case + Tempered Glass + Bluetooth Headset W46 + Stylus Pen (GM116) (Bundle)",
+    "url": "https://www.techcrazy.co.nz/products/apple-ipad-6th-gen-2018-9-7-inch-32gb-wifi-cellular-4g-space-gray-very-good-refurbished-shockproof-case-tempered-glass-bluetooth-headset-w46-stylus-pen-gm116-bundle",
+    "price": 304.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPad-6th-Gen-_2018_-9-7-inch-32GB-Wifi-_-Cellular-4G-BDL00189.jpg?v=1798011448",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-23T22:26:17Z"
+  },
+  "https://www.techcrazy.co.nz/products/apple-ipad-6th-gen-2018-9-7-inch-128gb-wifi-only-space-grey-good-refurbished-shockproof-case-tempered-glass-bluetooth-headset-w46-stylus-pen-gm116-bundle": {
+    "name": "Apple iPad 6th Gen (2018) 9.7-inch 128GB Wifi Only - Space Grey (Good-Refurbished) + Shockproof Case + Tempered Glass + Bluetooth Headset W46 + Stylus Pen (GM116) (Bundle)",
+    "url": "https://www.techcrazy.co.nz/products/apple-ipad-6th-gen-2018-9-7-inch-128gb-wifi-only-space-grey-good-refurbished-shockproof-case-tempered-glass-bluetooth-headset-w46-stylus-pen-gm116-bundle",
+    "price": 299.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPad-6th-Gen-_2018_-9-7-inch-128GB-Wifi-Only-BDL00188.jpg?v=1798008587",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-23T22:26:17Z"
+  },
+  "https://www.techcrazy.co.nz/products/apple-ipad-7th-gen-2019-10-2-inch-128gb-wifi-cellular-4g-space-gray-good-refurbished-rugged-case-tempered-glass-bluetooth-headset-w46-stylus-pen-gm116-bundle": {
+    "name": "Apple iPad 7th Gen (2019) 10.2-inch 128GB Wifi + Cellular 4G - Space Gray (Good-Refurbished) + Rugged Case + Tempered Glass + Bluetooth Headset W46 + Stylus Pen (GM116) (Bundle)",
+    "url": "https://www.techcrazy.co.nz/products/apple-ipad-7th-gen-2019-10-2-inch-128gb-wifi-cellular-4g-space-gray-good-refurbished-rugged-case-tempered-glass-bluetooth-headset-w46-stylus-pen-gm116-bundle",
+    "price": 368.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPad-7th-Gen-_2019_-10-2-inch-128GB-Wifi-_-Cellular-BDL00185_9adb5812-879f-426c-ac76-b2a35009e098.jpg?v=1798007194",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-23T22:26:17Z"
+  },
+  "https://www.techcrazy.co.nz/products/apple-ipad-7th-gen-2019-10-2-inch-128gb-wifi-cellular-4g-space-gray-very-good-refurbished-rugged-case-tempered-glass-bluetooth-headset-w46-stylus-pen-gm116-bundle": {
+    "name": "Apple iPad 7th Gen (2019) 10.2-inch 128GB Wifi + Cellular 4G - Space Gray (Very Good-Refurbished) + Rugged Case + Tempered Glass + Bluetooth Headset W46 + Stylus Pen (GM116) (Bundle)",
+    "url": "https://www.techcrazy.co.nz/products/apple-ipad-7th-gen-2019-10-2-inch-128gb-wifi-cellular-4g-space-gray-very-good-refurbished-rugged-case-tempered-glass-bluetooth-headset-w46-stylus-pen-gm116-bundle",
+    "price": 392.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPad-7th-Gen-_2019_-10-2-inch-128GB-Wifi-_-Cellular-BDL00185.jpg?v=1798007191",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-23T22:26:17Z"
+  },
+  "https://www.techcrazy.co.nz/products/apple-ipad-8th-gen-2020-10-2-inch-128gb-wifi-only-space-gray-good-refurbished-rugged-case-tempered-glass-bluetooth-headset-w46-stylus-pen-gm116-bundle": {
+    "name": "Apple iPad 8th Gen (2020) 10.2-inch 128GB Wifi Only - Space Gray (Good-Refurbished) + Rugged Case + Tempered Glass + Bluetooth Headset W46 + Stylus Pen (GM116) (Bundle)",
+    "url": "https://www.techcrazy.co.nz/products/apple-ipad-8th-gen-2020-10-2-inch-128gb-wifi-only-space-gray-good-refurbished-rugged-case-tempered-glass-bluetooth-headset-w46-stylus-pen-gm116-bundle",
+    "price": 394.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPad-8th-Gen-_2020_-10-2-inch-128GB-Wifi-Only-BDL00183_6fcfce4a-a673-4a82-96ce-060f1b988874.jpg?v=1798007186",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-23T22:26:17Z"
+  },
+  "https://www.techcrazy.co.nz/products/apple-ipad-8th-gen-2020-10-2-inch-128gb-wifi-only-space-gray-very-good-refurbished-rugged-case-tempered-glass-bluetooth-headset-stylus-pen-bundle": {
+    "name": "Apple iPad 8th Gen (2020) 10.2-inch 128GB Wifi Only - Space Gray (Very Good-Refurbished) + Rugged Case + Tempered Glass + Bluetooth Headset W46 + Stylus Pen (GM116) (Bundle)",
+    "url": "https://www.techcrazy.co.nz/products/apple-ipad-8th-gen-2020-10-2-inch-128gb-wifi-only-space-gray-very-good-refurbished-rugged-case-tempered-glass-bluetooth-headset-stylus-pen-bundle",
+    "price": 415.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPad-8th-Gen-_2020_-10-2-inch-128GB-Wifi-Only-BDL00183.jpg?v=1798007183",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-23T22:26:17Z"
   }
 }
