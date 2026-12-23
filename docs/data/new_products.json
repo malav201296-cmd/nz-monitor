@@ -1,26 +1,98 @@
 [
   {
-    "name": "Samsung Galaxy A32 6GB 128GB 4G - Awesome Blue (Acceptable-Refurbished)",
-    "url": "https://www.techcrazy.co.nz/products/samsung-galaxy-a32-6gb-128gb-4g-awesome-blue-acceptable-pre-owned",
-    "price": 199.0,
-    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/SamsungGalaxyA326GB128GB4G-AwesomeBlue-MP-02948_0ba25a0e-d810-4bea-83c9-61bde4c90f15.jpg?v=1774370588",
-    "site": "TechCrazy",
-    "date_first_seen": "2026-12-23T04:08:24Z"
+    "name": "Apple iPad 9 256GB Wi-FI Grey Excellent",
+    "url": "https://hotspotelectronics.co.nz/products/apple-ipad-9-256gb-wi-fi-grey-excellent",
+    "price": 549.99,
+    "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/iPad-9-64GB-Wi-FI-Brand-New.webp?v=1737028747",
+    "site": "Hotspot Electronics",
+    "date_first_seen": "2026-12-23T12:54:19Z"
   },
   {
-    "name": "Apple iPhone 15 Pro Max 256GB 5G - Blue Titanium (As New-Refurbished)",
-    "url": "https://www.techcrazy.co.nz/products/apple-iphone-15-pro-max-256gb-5g-blue-titanium-as-new-refurbished",
-    "price": 1499.0,
-    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPhone-15-Pro-Max-256GB-5G-MP-01326_d3666369-ce92-450f-9ce5-d243e7dc4800.jpg?v=1797998748",
-    "site": "TechCrazy",
-    "date_first_seen": "2026-12-23T04:08:24Z"
+    "name": "Apple Macbook pro 14 inch( 2023) M2 Pro 16/512GB Excellent",
+    "url": "https://hotspotelectronics.co.nz/products/apple-macbook-pro-14-inch-2023-m2-pro-16-512gb-excellent",
+    "price": 1799.99,
+    "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/m1-macbook-pro-pp-header-600x563.png?v=1797821875",
+    "site": "Hotspot Electronics",
+    "date_first_seen": "2026-12-23T12:54:19Z"
   },
   {
-    "name": "Samsung Galaxy S23 Plus 8GB 256GB 5G - Phantom Black (Good-Refurbished)",
-    "url": "https://www.techcrazy.co.nz/products/samsung-galaxy-s23-plus-8gb-256gb-5g-phantom-black-good-refurbished",
-    "price": 649.0,
-    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Samsung-Galaxy-S23-Plus-8GB-256GB-5G-MP01017_d9a452b6-4335-4528-aeeb-9022112e1ac6.jpg?v=1797998652",
+    "name": "Apple iPad 7th Gen (2019) 10.2-inch 128GB Wifi Only - Space Gray (Acceptable-Refurbished) + Rugged Case + Tempered Glass + Bluetooth Headset W46 + Stylus Pen (GM116) (Bundle)",
+    "url": "https://www.techcrazy.co.nz/products/apple-ipad-7th-gen-2019-10-2-inch-128gb-wifi-only-space-gray-acceptable-refurbished-rugged-case-tempered-glass-bluetooth-headset-w46-stylus-pen-gm116-bundle",
+    "price": 316.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPad-7th-Gen-_2019_-10-2-inch-128GB-BDL00187.jpg?v=1798007634",
     "site": "TechCrazy",
-    "date_first_seen": "2026-12-23T04:08:24Z"
+    "date_first_seen": "2026-12-23T12:54:19Z"
+  },
+  {
+    "name": "Apple iPad 6th Gen (2018) 9.7-inch 32GB Wifi + Cellular 4G - Space Gray (Acceptable-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-ipad-6th-gen-2018-9-7-inch-32gb-wifi-cellular-4g-space-gray-acceptable-refurbished",
+    "price": 216.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple_20iPad_206_2032gb_20WiFi_20_20Cellular_203G4G_20CT_2000753_4e6e8005-5eb7-41a4-ba18-05ac8c02495b.jpg?v=1798003396",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-23T12:54:19Z"
+  },
+  {
+    "name": "Apple iPad 6th Gen (2018) 9.7-inch 32GB Wifi + Cellular 4G - Space Gray (Good-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-ipad-6th-gen-2018-9-7-inch-32gb-wifi-cellular-4g-space-gray-good-refurbished",
+    "price": 232.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple_20iPad_206_2032gb_20WiFi_20_20Cellular_203G4G_20CT_2000753_cad2b949-e8b8-4374-86ff-b9bb7423bd9b.jpg?v=1798002930",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-23T12:54:19Z"
+  },
+  {
+    "name": "Apple iPad 6th Gen (2018) 9.7-inch 32GB Wifi + Cellular 4G - Space Gray (Very Good-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-ipad-6th-gen-2018-9-7-inch-32gb-wifi-cellular-4g-space-gray-very-good-refurbished",
+    "price": 244.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple_20iPad_206_2032gb_20WiFi_20_20Cellular_203G4G_20CT_2000753_4b6af491-ba4b-4ebc-a006-00854cad0d8c.jpg?v=1798002794",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-23T12:54:19Z"
+  },
+  {
+    "name": "Apple iPad 6th Gen (2018) 9.7-inch 128GB Wifi + Cellular 4G - Silver (Very Good-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-ipad-6th-gen-2018-9-7-inch-128gb-wifi-cellular-4g-silver-very-good-refurbished",
+    "price": 288.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPad-6th-Gen-_2018_-9-7-inch-128GB-CT06908.jpg?v=1798002527",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-23T12:54:19Z"
+  },
+  {
+    "name": "Apple iPad 7th Gen (2019) 10.2-inch 32GB Wifi Only - Space Gray (Acceptable-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-ipad-7th-gen-2019-10-2-inch-32gb-wifi-only-space-gray-acceptable-refurbished",
+    "price": 234.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPad-7th-Gen-32GB-Space-Grey-CT-00675_a163c120-a541-46a6-a5b8-cbfd7214055c.jpg?v=1798002117",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-23T12:54:19Z"
+  },
+  {
+    "name": "Apple iPad 7th Gen (2019) 10.2-inch 128GB Wifi Only - Silver (Very Good-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-ipad-7th-gen-2019-10-2-inch-128gb-wifi-only-silver-very-good-refurbished",
+    "price": 298.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPad-7th-Gen-_2019_-CT00671_7cb5b5b8-65e8-4603-b619-f9645c3a9b24.jpg?v=1798001910",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-23T12:54:19Z"
+  },
+  {
+    "name": "Apple iPad 7th Gen (2019) 10.2-inch 128GB Wifi Only - Space Gray (Acceptable-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-ipad-7th-gen-2019-10-2-inch-128gb-wifi-only-space-gray-acceptable-refurbished",
+    "price": 256.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPad-7th-Gen-32GB-Space-Grey-CT-00675_a8570ddd-cb8b-4625-b9e3-b5c2731339d3.jpg?v=1798001443",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-23T12:54:19Z"
+  },
+  {
+    "name": "Apple iPad 8th Gen (2020) 10.2-inch 128GB Wifi Only - Space Gray (Good-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-ipad-8th-gen-2020-10-2-inch-128gb-wifi-only-space-gray-good-refurbished",
+    "price": 334.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPad-8-_2021_-128GB-Wifi-_-Cellular-4G-CT-03195_9cdc454f-5c3b-4664-9c72-8157c4c5aef3.jpg?v=1798001106",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-23T12:54:19Z"
+  },
+  {
+    "name": "Apple iPhone 14 Pro 128GB 5G - Space Black (Good-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-iphone-14-pro-128gb-5g-good-pre-owned",
+    "price": 834.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/AppleiPhone14ProMax128GB5G-SpaceBlackMP03248_4116a817-149b-4394-b7b8-32e876a46762.png?v=1776923958",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-23T12:54:19Z"
   }
 ]
