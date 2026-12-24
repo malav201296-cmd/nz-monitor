@@ -2434,7 +2434,7 @@
   "https://hotspotelectronics.co.nz/products/screen-repair": {
     "name": "Repair",
     "url": "https://hotspotelectronics.co.nz/products/screen-repair",
-    "price": 790.0,
+    "price": 330.0,
     "image": "",
     "site": "Hotspot Electronics",
     "date_first_seen": "2026-06-06T05:24:57Z"
@@ -9922,7 +9922,7 @@
   "https://www.techcrazy.co.nz/products/apple-iphone-12-64gb-5g-battery-100-black-acceptable-reconditioned": {
     "name": "Apple iPhone 12 64GB 5G Battery 100% - Black (Acceptable-Refurbished)",
     "url": "https://www.techcrazy.co.nz/products/apple-iphone-12-64gb-5g-battery-100-black-acceptable-reconditioned",
-    "price": 399.0,
+    "price": 384.0,
     "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPhone-12-64GB-Black-MP-03630_192159c9-2e25-4474-b6e2-0c6c2d556b28.jpg?v=1769047514",
     "site": "TechCrazy",
     "date_first_seen": "2026-06-06T05:24:57Z"
@@ -43074,7 +43074,7 @@
   "https://www.techcrazy.co.nz/products/apple-iphone-14-pro-max-256gb-as-new-condition-2": {
     "name": "Apple iPhone 14 Pro Max 256GB - Deep Purple (As New-Refurbished)",
     "url": "https://www.techcrazy.co.nz/products/apple-iphone-14-pro-max-256gb-as-new-condition-2",
-    "price": 2299.0,
+    "price": 1216.0,
     "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/AppleiPhone14ProMax256GBMP-02845_2266e139-acc7-4522-a973-89a7fa1401c1.jpg?v=1692574703",
     "site": "TechCrazy",
     "date_first_seen": "2026-06-06T05:35:30Z"
@@ -66458,7 +66458,7 @@
   "https://www.techcrazy.co.nz/products/apple-iphone-12-64gb-5g-battery-100-white-very-good-refurbished": {
     "name": "Apple iPhone 12 64GB 5G Battery 100% - White (Very Good-Refurbished)",
     "url": "https://www.techcrazy.co.nz/products/apple-iphone-12-64gb-5g-battery-100-white-very-good-refurbished",
-    "price": 499.0,
+    "price": 434.0,
     "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPhone-12-64GB-White-MP-03409_c643e7ea-2cbd-42da-bac0-0a04509f42e2.jpg?v=1797953964",
     "site": "TechCrazy",
     "date_first_seen": "2026-12-22T22:38:43Z"
@@ -66600,7 +66600,7 @@
     "date_first_seen": "2026-12-23T04:08:24Z"
   },
   "https://hotspotelectronics.co.nz/products/apple-ipad-9-256gb-wi-fi-grey-excellent": {
-    "name": "Apple iPad 9 256GB Wi-FI Grey Excellent",
+    "name": "Apple iPad 9th Gen 256GB Wi-Fi Space Grey Excellent",
     "url": "https://hotspotelectronics.co.nz/products/apple-ipad-9-256gb-wi-fi-grey-excellent",
     "price": 549.99,
     "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/iPad-9-64GB-Wi-FI-Brand-New.webp?v=1737028747",
@@ -66608,7 +66608,7 @@
     "date_first_seen": "2026-12-23T12:54:19Z"
   },
   "https://hotspotelectronics.co.nz/products/apple-macbook-pro-14-inch-2023-m2-pro-16-512gb-excellent": {
-    "name": "Apple Macbook pro 14 inch( 2023) M2 Pro 16/512GB Excellent",
+    "name": "Apple MacBook Pro 14-inch (2023) M2 Pro 16GB RAM 512GB SSD Space Grey Excellent",
     "url": "https://hotspotelectronics.co.nz/products/apple-macbook-pro-14-inch-2023-m2-pro-16-512gb-excellent",
     "price": 1799.99,
     "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/m1-macbook-pro-pp-header-600x563.png?v=1797821875",
@@ -66742,5 +66742,61 @@
     "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPad-8th-Gen-_2020_-10-2-inch-128GB-Wifi-Only-BDL00183.jpg?v=1798007183",
     "site": "TechCrazy",
     "date_first_seen": "2026-12-23T22:26:17Z"
+  },
+  "https://hotspotelectronics.co.nz/products/apple-ipad-5th-gen-32gb-wi-fi-cellular-space-grey-excellent": {
+    "name": "iPad 5 32GB Wi-Fi / Cellular  Space Grey Excellent",
+    "url": "https://hotspotelectronics.co.nz/products/apple-ipad-5th-gen-32gb-wi-fi-cellular-space-grey-excellent",
+    "price": 189.99,
+    "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/iPad-5-32GB-Wi-Fi-Cellular-Space-Grey-Excellent.webp?v=1737027032",
+    "site": "Hotspot Electronics",
+    "date_first_seen": "2026-12-24T04:15:04Z"
+  },
+  "https://hotspotelectronics.co.nz/products/apple-ipad-5th-gen-32gb-wi-fi-cellular-silver-excellent": {
+    "name": "iPad 5 32GB Wi-Fi & Cellular Silver Excellent",
+    "url": "https://hotspotelectronics.co.nz/products/apple-ipad-5th-gen-32gb-wi-fi-cellular-silver-excellent",
+    "price": 189.99,
+    "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/SIL-image-0_c64c95f2-07ef-44bb-8089-926b1c9f6eae.webp?v=1706852778",
+    "site": "Hotspot Electronics",
+    "date_first_seen": "2026-12-24T04:15:04Z"
+  },
+  "https://hotspotelectronics.co.nz/products/apple-ipad-10th-gen-256gb-wi-fi-cellular-blue-excellent": {
+    "name": "Buy Apple iPad 10th Gen 256GB Wi-Fi + Cellular Blue - Excellent Condition",
+    "url": "https://hotspotelectronics.co.nz/products/apple-ipad-10th-gen-256gb-wi-fi-cellular-blue-excellent",
+    "price": 699.99,
+    "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/SKY-image-0.webp?v=1749623511",
+    "site": "Hotspot Electronics",
+    "date_first_seen": "2026-12-24T04:15:04Z"
+  },
+  "https://www.techcrazy.co.nz/products/apple-iphone-16-pro-512gb-5g-desert-titanium-very-good-refurbished": {
+    "name": "Apple iPhone 16 Pro 512GB 5G - Desert Titanium (Very Good-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-iphone-16-pro-512gb-5g-desert-titanium-very-good-refurbished",
+    "price": 0.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple_iPhone_16_Pro_512GB_5G_-_Desert_Titanium.jpg?v=1798085594",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-24T04:15:04Z"
+  },
+  "https://www.techcrazy.co.nz/products/360-rotation-case-for-ipad-7th-10-2-9th-10-2-pro-10-5-air-10-5-black": {
+    "name": "360 Rotation Case for iPad 7th 10.2 /9th 10.2 /Pro 10.5/air 10.5 - Black",
+    "url": "https://www.techcrazy.co.nz/products/360-rotation-case-for-ipad-7th-10-2-9th-10-2-pro-10-5-air-10-5-black",
+    "price": 0.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/360-Rotation-Case-for-iPad-7th-CTA05481.jpg?v=1798081431",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-24T04:15:04Z"
+  },
+  "https://www.techcrazy.co.nz/products/apple-iphone-12-pro-max-128gb-5g-battery-100-pacific-blue-acceptable-refurbished": {
+    "name": "Apple iPhone 12 Pro Max 128GB 5G Battery 100% - Pacific Blue (Acceptable-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-iphone-12-pro-max-128gb-5g-battery-100-pacific-blue-acceptable-refurbished",
+    "price": 525.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple_20iPhone_2012_20Pro_20Max_20128GB_205G_20MP_2002925_2001_888f4d54-bc66-4462-ac76-6fc90dd41f6d.jpg?v=1798077565",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-24T04:15:04Z"
+  },
+  "https://www.techcrazy.co.nz/products/ironguard-series-case-for-ipad-7th-8th-9th-gen-10-2-inch-pro-10-5-air-3-10-5-black": {
+    "name": "IronGuard Series Case for iPad 7th / 8th / 9th Gen 10.2-inch / Pro 10.5 / Air 3 10.5 - Black",
+    "url": "https://www.techcrazy.co.nz/products/ironguard-series-case-for-ipad-7th-8th-9th-gen-10-2-inch-pro-10-5-air-3-10-5-black",
+    "price": 0.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/IronGuard-Series-Case-for-iPad-7th-CTA05480.jpg?v=1798079141",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-24T04:15:04Z"
   }
 }
