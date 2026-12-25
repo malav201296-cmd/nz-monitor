@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "name": "Apple iPhone 14 Pro 128GB 5G Battery 100% - Deep Purple (Good-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-iphone-14-pro-128gb-5g-battery-100-deep-purple-good-refurbished",
+    "price": 1099.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple_20iPhone_2014_20Pro_20128GB_205G_20-_20Deep_20Purple_20MP_2002268.png?v=1798165950",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-25T03:57:01Z"
+  },
+  {
+    "name": "Apple iPhone 13 128GB 5G Battery 100% - Starlight (Good-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-iphone-13-128gb-5g-battery-100-starlight-good-refurbished",
+    "price": 586.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPhone-13-128GB-MP-03178_0f2d7fa7-084d-4593-9d67-bd7fca7cad58.jpg?v=1798161526",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-25T03:57:01Z"
+  },
+  {
+    "name": "Apple iPhone 13 128GB 5G Battery 100% - Starlight (Acceptable-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/apple-iphone-13-128gb-5g-battery-100-starlight-acceptable-refurbished",
+    "price": 599.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPhone-13-128GB-MP-03178_71c4fce7-f0b5-4844-b59c-020583e5d0ee.jpg?v=1798161392",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-25T03:57:01Z"
+  },
+  {
+    "name": "Samsung Galaxy S20 FE 6GB 128GB 4G Dual Sim - Cloud Navy (Very Good-Refurbished) + Audio Sunglasses (DI87 Max) + Bluetooth Headset (W63) (Bundle)",
+    "url": "https://www.techcrazy.co.nz/products/samsung-galaxy-s20-fe-6gb-128gb-4g-dual-sim-cloud-navy-very-good-refurbished-audio-sunglasses-di87-max-bluetooth-headset-w63-bundle",
+    "price": 399.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Samsung-Galaxy-S20-FE-6GB-128GB-BDL00190.jpg?v=1798161255",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-25T03:57:01Z"
+  },
+  {
+    "name": "Hoco Premium Bluetooth Headset Active Noise Cancelling (W63) - Silver",
+    "url": "https://www.techcrazy.co.nz/products/hoco-premium-bluetooth-headset-active-noise-cancelling-w63-silver",
+    "price": 99.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Hoco-Premium-Bluetooth-Headset-Active-Noise-Cancelling-_W63_-AU09569.jpg?v=1798160647",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-25T03:57:01Z"
+  }
+]
