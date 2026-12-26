@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "name": "Apple iPhone 13 256GB 5G - Pink (Good Pre-Owned)",
+    "url": "https://www.techcrazy.co.nz/products/apple-iphone-13-4gb-256gb-5g-good-pre-owned",
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPhone-13-128GB-5G-MP-03413_07715e40-19c8-4e3a-8b67-4f2d37b27f94.jpg?v=1747327061",
+    "site": "TechCrazy",
+    "old_price": 899.0,
+    "new_price": 649.0,
+    "saving": 250.0,
+    "saving_pct": 27.8,
+    "date_first_seen": "2026-06-06T05:35:30Z",
+    "detected_at": "2026-12-26T03:55:19Z"
+  }
+]
