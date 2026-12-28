@@ -1,1 +1,86 @@
-[]
+[
+  {
+    "name": "Apple iPhone 16 Pro Max 256GB Black Titanium  Excellent",
+    "url": "https://hotspotelectronics.co.nz/products/apple-iphone-16-pro-max-256gb-black-titanium-excellent",
+    "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/iphone-16-pro-max-256gb-black-titanium-excellent-front-back.webp?v=1797850905",
+    "site": "Hotspot Electronics",
+    "old_price": 1599.99,
+    "new_price": 1549.99,
+    "saving": 50.0,
+    "saving_pct": 3.1,
+    "date_first_seen": "2026-07-16T01:49:18Z",
+    "detected_at": "2026-12-28T15:11:14Z"
+  },
+  {
+    "name": "Apple iPhone 17 Pro Max 256GB Silver Excellent",
+    "url": "https://hotspotelectronics.co.nz/products/apple-iphone-17-pro-max-256gb-silver-excellent",
+    "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/Screenshot2025-11-22173355.png?v=1763786340",
+    "site": "Hotspot Electronics",
+    "old_price": 1999.99,
+    "new_price": 1899.99,
+    "saving": 100.0,
+    "saving_pct": 5.0,
+    "date_first_seen": "2026-06-06T05:24:57Z",
+    "detected_at": "2026-12-28T15:11:14Z"
+  },
+  {
+    "name": "Apple iPhone 17 Air 256GB Cloud White Brand New",
+    "url": "https://hotspotelectronics.co.nz/products/apple-iphone-17-air-256gb-cloud-white-brand-new",
+    "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/N245678_01.webp?v=1792986963",
+    "site": "Hotspot Electronics",
+    "old_price": 1799.99,
+    "new_price": 1729.99,
+    "saving": 70.0,
+    "saving_pct": 3.9,
+    "date_first_seen": "2026-10-26T11:55:36Z",
+    "detected_at": "2026-12-28T15:11:14Z"
+  },
+  {
+    "name": "Apple iPhone 17 Pro Max 256GB Deep Blue Excellent",
+    "url": "https://hotspotelectronics.co.nz/products/apple-iphone-17-pro-max-256gb-deep-blue-excellent",
+    "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/iphone-17-pro-max-deep-blue-pdp-image-position-1.png?v=1764022348",
+    "site": "Hotspot Electronics",
+    "old_price": 1999.99,
+    "new_price": 1899.99,
+    "saving": 100.0,
+    "saving_pct": 5.0,
+    "date_first_seen": "2026-06-08T14:40:57Z",
+    "detected_at": "2026-12-28T15:11:14Z"
+  },
+  {
+    "name": "Apple iPhone 16 Pro Max 256GB Natural Titanium Excellent",
+    "url": "https://hotspotelectronics.co.nz/products/apple-iphone-16-pro-max-256gb-natural-titanium-excellent",
+    "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/NAT-image-0.jpg?v=1769133952",
+    "site": "Hotspot Electronics",
+    "old_price": 1599.99,
+    "new_price": 1549.99,
+    "saving": 50.0,
+    "saving_pct": 3.1,
+    "date_first_seen": "2026-08-02T01:55:26Z",
+    "detected_at": "2026-12-28T15:11:14Z"
+  },
+  {
+    "name": "Apple iPhone 16 Pro Max 512GB Desert Titanium Excellent",
+    "url": "https://hotspotelectronics.co.nz/products/apple-iphone-16-pro-max-512gb-desert-titanium-excellent",
+    "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/DES-image-0_ee2ca296-c33f-45c3-a322-2cc52ac60119.webp?v=1761001790",
+    "site": "Hotspot Electronics",
+    "old_price": 1699.99,
+    "new_price": 1649.99,
+    "saving": 50.0,
+    "saving_pct": 2.9,
+    "date_first_seen": "2026-08-02T01:55:26Z",
+    "detected_at": "2026-12-28T15:11:14Z"
+  },
+  {
+    "name": "Apple iPhone 17 Pro Max 256GB Cosmic Orange Excellent",
+    "url": "https://hotspotelectronics.co.nz/products/apple-iphone-17-pro-max-256gb-cosmic-orange-excellent",
+    "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/Screenshot2025-11-22174054_388d49fb-80e4-44bf-ae8b-091ee3bee8fc.png?v=1780625926",
+    "site": "Hotspot Electronics",
+    "old_price": 1999.99,
+    "new_price": 1899.99,
+    "saving": 100.0,
+    "saving_pct": 5.0,
+    "date_first_seen": "2026-06-06T05:24:57Z",
+    "detected_at": "2026-12-28T15:11:14Z"
+  }
+]
