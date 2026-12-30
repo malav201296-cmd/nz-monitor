@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "name": "8 Gauge Car Amplifier Subwoofer Wiring Kit",
+    "url": "https://hotspotelectronics.co.nz/products/8-gauge-wiring-kit",
+    "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/products/8-GUAGE-WIRING-KIT-HOTSPOT-ELECTRONICS.png?v=1723890543",
+    "site": "Hotspot Electronics",
+    "old_price": 25.0,
+    "new_price": 24.99,
+    "saving": 0.01,
+    "saving_pct": 0.0,
+    "date_first_seen": "2026-06-06T05:24:57Z",
+    "detected_at": "2026-12-30T04:16:52Z"
+  },
+  {
+    "name": "HP Elitebook 840 G8 14-inch i7 11th Gen 16GB 512GB @2.80GHz Windows 11 Pro Notebook PC - Silver (Very Good-Refurbished)",
+    "url": "https://www.techcrazy.co.nz/products/hp-elitebook-840-g8-14-inch-i7-11th-gen-16gb-512gb-2-80ghz-windows-11-pro-notebook-pc-silver-very-good-pre-owned",
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/HP-Elitebook-840-G8-14-inch-i5-11th-Gen-CT-00764_d2405cce-8dcf-4cf7-b86d-dc2825fd719e.jpg?v=1772499313",
+    "site": "TechCrazy",
+    "old_price": 899.0,
+    "new_price": 699.0,
+    "saving": 200.0,
+    "saving_pct": 22.2,
+    "date_first_seen": "2026-06-06T05:24:57Z",
+    "detected_at": "2026-12-30T04:16:52Z"
+  },
+  {
+    "name": "Samsung Galaxy S24 Ultra 12GB 256GB 5G - Titanium Violet (Very Good Pre-Owned)",
+    "url": "https://www.techcrazy.co.nz/products/samsung-galaxy-s24-ultra-12gb-256gb-5g-cobalt-violet-very-good-pre-owned",
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/SamsungGalaxyS24Ultra12GB512GBMP02599_a8182aaf-9bed-4954-a0b9-f89b81401455.jpg?v=1763438391",
+    "site": "TechCrazy",
+    "old_price": 1264.0,
+    "new_price": 1099.0,
+    "saving": 165.0,
+    "saving_pct": 13.1,
+    "date_first_seen": "2026-06-06T05:24:57Z",
+    "detected_at": "2026-12-30T04:16:52Z"
+  },
+  {
+    "name": "Samsung Galaxy S24 Ultra 12GB 256GB 5G - Titanium Yellow (As New - Pre-Owned)",
+    "url": "https://www.techcrazy.co.nz/products/samsung-galaxy-s24-ultra-12gb-256gb-5g-as-new-pre-owned-1",
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/products/Samsung-Galaxy-S24-Ultra-12GB-256GB-5G-Titanium-Yellow-MP-00064.jpg?v=1707780885",
+    "site": "TechCrazy",
+    "old_price": 1188.0,
+    "new_price": 1098.0,
+    "saving": 90.0,
+    "saving_pct": 7.6,
+    "date_first_seen": "2026-06-06T05:35:30Z",
+    "detected_at": "2026-12-30T04:16:52Z"
+  }
+]
