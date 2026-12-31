@@ -62210,7 +62210,7 @@
   "https://www.techcrazy.co.nz/products/apple-ipad-9th-gen-2021-10-2-inch-64gb-wifi-only-space-gray-very-good-refurbished-temp-glass-case-smart-watch-bundle": {
     "name": "Apple iPad 9th Gen (2021) 10.2-inch 64GB Wifi Only - Space Gray (Very Good-Refurbished) + Temp Glass+Case+Smart Watch (Bundle)",
     "url": "https://www.techcrazy.co.nz/products/apple-ipad-9th-gen-2021-10-2-inch-64gb-wifi-only-space-gray-very-good-refurbished-temp-glass-case-smart-watch-bundle",
-    "price": 449.0,
+    "price": 468.0,
     "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPad-9th-Gen-_2021_-10-2-inch-64GB-Wifi-BDL00036.jpg?v=1793065283",
     "site": "TechCrazy",
     "date_first_seen": "2026-10-27T03:01:09Z"
@@ -67056,7 +67056,7 @@
     "date_first_seen": "2026-12-30T23:06:43Z"
   },
   "https://www.techcrazy.co.nz/products/apple-macbook-air-2020-13-3-inch-m1-chip-cpu-8-cores-gpu-7-cores-8gb-256gb-space-grey-good-refurbished-laptop-bag-wireless-mouse-bluetooth-headset-bundle": {
-    "name": "Apple Macbook Air (2020) 13.3-inch M1 Chip CPU-8 Cores/GPU 7-Cores 8GB 256GB - Space Grey (Good-Refurbished) + Laptop Bag + Wireless Mouse (GM41) + Bluetooth Headset (W63) (Bundle)",
+    "name": "Apple Macbook Air (2020) 13.3-inch M1 Chip CPU-8 Cores/GPU 7-Cores 8GB 256GB - Space Grey (Good-Refurbished) + Laptop Bag + Wireless Mouse (GM41) + ANC Headset (W63) (Bundle)",
     "url": "https://www.techcrazy.co.nz/products/apple-macbook-air-2020-13-3-inch-m1-chip-cpu-8-cores-gpu-7-cores-8gb-256gb-space-grey-good-refurbished-laptop-bag-wireless-mouse-bluetooth-headset-bundle",
     "price": 944.0,
     "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-Macbook-Air-_2020_-13-3-inch-M1-Chip-BDL00218.jpg?v=1798641148",
@@ -67126,5 +67126,45 @@
     "image": "https://cdn.shopify.com/s/files/1/0622/9711/2822/files/Samsung-Galaxy-Tab-Active-2-16GB-Wifi-Cellular-w-Rugged-Case-Black-As-New-Pre-owned.webp?v=1703889193",
     "site": "Hotspot Electronics",
     "date_first_seen": "2026-12-31T13:41:46Z"
+  },
+  "https://www.techcrazy.co.nz/products/apple-ipad-kids-adventurer-shockproof-case-for-7th-8th-9th-air-3-pro-10-5-inch-blue": {
+    "name": "Apple iPad Kids Adventurer Shockproof Case For 7th / 8th / 9th / Air 3 / Pro 10.5-inch - Blue",
+    "url": "https://www.techcrazy.co.nz/products/apple-ipad-kids-adventurer-shockproof-case-for-7th-8th-9th-air-3-pro-10-5-inch-blue",
+    "price": 49.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Apple-iPad-Kids-Adventurer-Shockproof-Case-For-7th-CTA01255.jpg?v=1798732653",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-31T22:58:19Z"
+  },
+  "https://www.techcrazy.co.nz/products/keephone-stanta-anti-scratch-matte-clear-case-with-magnetic-leather-strap-kickstand-for-iphone-17-pro-18-pro-grey": {
+    "name": "Keephone Stanta Anti-Scratch Matte Clear Case with Magnetic Leather Strap & Kickstand for iPhone 17 Pro / 18 Pro - Grey",
+    "url": "https://www.techcrazy.co.nz/products/keephone-stanta-anti-scratch-matte-clear-case-with-magnetic-leather-strap-kickstand-for-iphone-17-pro-18-pro-grey",
+    "price": 59.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Keephone-Stanta-Anti-Scratch-Matte-Clear-Case-MBA09891.jpg?v=1798731723",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-31T22:58:19Z"
+  },
+  "https://www.techcrazy.co.nz/products/keephone-x-crystal-ultra-clear-anti-yellowing-case-for-iphone-duo-clear": {
+    "name": "Keephone X-CRYSTAL Ultra Clear Anti-Yellowing Case for iPhone Duo - Clear",
+    "url": "https://www.techcrazy.co.nz/products/keephone-x-crystal-ultra-clear-anti-yellowing-case-for-iphone-duo-clear",
+    "price": 23.8,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Keephone-X-CRYSTAL-Ultra-Clear-Anti-Yellowing-Case-for-iPhone-Duo---Clear-MBA09890-4.jpg?v=1798730770",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-31T22:58:19Z"
+  },
+  "https://www.techcrazy.co.nz/products/keephone-gearmag-magnetic-matte-case-for-iphone-duo-white": {
+    "name": "Keephone GEARMAG Magnetic Matte Case for iPhone Duo - White",
+    "url": "https://www.techcrazy.co.nz/products/keephone-gearmag-magnetic-matte-case-for-iphone-duo-white",
+    "price": 99.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Keephone-GEARMAG-Magnetic-Matte-Case-for-iPhone-Duo---White-MBA09889-2.jpg?v=1798730270",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-31T22:58:19Z"
+  },
+  "https://www.techcrazy.co.nz/products/keephone-gearmag-magnetic-matte-case-for-iphone-duo-black": {
+    "name": "Keephone GEARMAG Magnetic Matte Case for iPhone Duo - Black",
+    "url": "https://www.techcrazy.co.nz/products/keephone-gearmag-magnetic-matte-case-for-iphone-duo-black",
+    "price": 99.0,
+    "image": "https://cdn.shopify.com/s/files/1/0738/7879/8627/files/Keephone-GEARMAG-Magnetic-Matte-Case-for-iPhone-Duo---Black-MBA09888-1.jpg?v=1798729796",
+    "site": "TechCrazy",
+    "date_first_seen": "2026-12-31T22:58:19Z"
   }
 }
